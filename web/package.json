@@ -8,7 +8,7 @@
     "build": "astro check && astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "lint": "prettier --write \"**/*.{js,jsx,ts,tsx,md,mdx,astro}\" && eslint --fix \"src/**/*.{js,ts,jsx,tsx,astro}\""
+    "lint": "bun fmt \"**/*.{js,jsx,ts,tsx,md,mdx,astro}\" && oxlint --fix src"
   },
   "dependencies": {
     "@astrojs/check": "0.9.10",
