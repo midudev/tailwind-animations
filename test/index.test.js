@@ -1,5 +1,5 @@
 import { generatePluginCSS } from './utils.js'
-import { describe, it, expect } from 'vitest'
+import { describe, it, expect } from 'bun:test'
 
 describe('tailwindcss-animations plugins', () => {
   it('use a predefined animation', async () => {

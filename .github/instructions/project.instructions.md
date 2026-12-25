@@ -109,7 +109,7 @@ If there are no tests, at least propose a minimal test strategy.
 - Favor explicit naming over abbreviations.
 - Avoid hidden magic defaults unless clearly documented.
 - Keep types accurate (TS types for config, exported helpers, etc.).
-- Keep formatting consistent with the repo (lint, prettier, etc.).
+- Use `bun fmt` and `bun lint`.
 
 ## Review checklist (use this when reviewing a PR)
 

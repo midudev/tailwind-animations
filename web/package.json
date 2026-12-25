@@ -9,7 +9,7 @@
     "build": "astro check && astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "lint": "bun fmt \"**/*.{js,jsx,ts,tsx,md,mdx,astro}\" && oxlint --fix src"
+    "lint": "bun fmt \"**/*.{js,jsx,ts,tsx,md,mdx,astro}\" && bun lint --no-script --fix src"
   },
   "dependencies": {
     "@astrojs/check": "0.9.12",

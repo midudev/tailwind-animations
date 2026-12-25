@@ -19,8 +19,14 @@ jobs:
         uses: oven-sh/setup-bun@v2
         with:
           bun-version: latest
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Set up pnpm
+        uses: pnpm/action-setup@v6
       - name: Install dependencies
-        run: bun install
+        run: pnpm install --frozen-lockfile --ignore-scripts
       - name: Run Linter
         run: bun run lint
       - name: Run tests

@@ -21,15 +21,16 @@
   "homepage": "https://tailwind-animations.com",
   "type": "module",
   "scripts": {
-    "lint": "oxlint",
-    "lint:fix": "oxlint --fix",
-    "test": "vitest",
-    "test:ci": "vitest run",
+    "lint": "bun lint --no-script",
+    "lint:fix": "bun lint --no-script --fix",
+    "test": "bun test",
+    "test:ci": "bun test",
     "sync:scoped": "node ./scripts/sync-scoped-package.mjs",
     "publish:official": "pnpm publish --access public --no-git-checks",
     "publish:scoped": "pnpm --dir ./packages/scoped publish --access public --no-git-checks",
     "deprecate:scoped": "node ./scripts/deprecate-scoped.mjs",
-    "publish:both": "node ./scripts/publish-both.mjs"
+    "publish:both": "node ./scripts/publish-both.mjs",
+    "format": "bun fmt"
   },
   "keywords": [
     "tailwind",
@@ -45,14 +46,8 @@
   "devDependencies": {
     "@csstools/postcss-minify": "3.0.0",
     "@tailwindcss/postcss": "4.3.3",
-    "oxlint": "1.96.0",
     "postcss": "8.5.28",
-    "prettier": "3.9.8",
-    "prettier-config-standard": "7.0.0",
-    "prettier-plugin-astro": "1.0.1",
-    "prettier-plugin-tailwindcss": "0.8.1",
     "tailwindcss": "4.3.3",
-    "typescript": "6.0.3",
-    "vitest": "5.0.1"
+    "typescript": "6.0.3"
   }
 }
