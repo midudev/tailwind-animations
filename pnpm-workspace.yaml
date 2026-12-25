@@ -9,3 +9,16 @@ allowBuilds:
 
 onlyBuiltDependencies:
   - '@tailwindcss/oxide'
+overrides:
+  'mdast-util-to-hast@13': 13.2.1
+  'ajv@8': 8.18.0
+  'picomatch@2': 2.3.2
+  'fast-uri@3': 3.1.9
+  'source-map-js@>=1 <1.2.2': 1.2.4
+  'sharp@>=0.35.0 <0.35.5': 0.35.6
+  'vite@8': 8.4.3
+  '@vitest/mocker@5': 5.0.5
+  'undici@>=8 <8.12.2': 8.13.1
+  'css-what@>=6 <8.1.0': 8.1.0
+  'semver@>=7 <7.8.6': 7.8.6
+  'domutils@3': 4.1.2
