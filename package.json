@@ -1,5 +1,5 @@
 {
-  "packageManager": "pnpm@11.28.2",
+  "packageManager": "bun@1.5.0",
   "name": "tailwind-animations",
   "version": "1.0.2",
   "description": "Tailwind CSS plugin to add animations to your website",
@@ -26,8 +26,8 @@
     "test": "bun test",
     "test:ci": "bun test",
     "sync:scoped": "node ./scripts/sync-scoped-package.mjs",
-    "publish:official": "pnpm publish --access public --no-git-checks",
-    "publish:scoped": "pnpm --dir ./packages/scoped publish --access public --no-git-checks",
+    "publish:official": "bun publish --access public",
+    "publish:scoped": "bun publish --cwd ./packages/scoped --access public",
     "deprecate:scoped": "node ./scripts/deprecate-scoped.mjs",
     "publish:both": "node ./scripts/publish-both.mjs",
     "format": "bun fmt"
@@ -49,5 +49,28 @@
     "postcss": "8.5.28",
     "tailwindcss": "4.3.3",
     "typescript": "6.0.3"
-  }
+  },
+  "workspaces": [
+    "packages/scoped",
+    "web"
+  ],
+  "overrides": {
+    "mdast-util-to-hast@13": "13.2.1",
+    "ajv@8": "8.18.0",
+    "picomatch@2": "2.3.2",
+    "fast-uri@3": "3.1.9",
+    "source-map-js@>=1 <1.2.2": "1.2.4",
+    "sharp@>=0.35.0 <0.35.5": "0.35.6",
+    "vite@8": "8.4.3",
+    "@vitest/mocker@5": "5.0.5",
+    "undici@>=8 <8.12.2": "8.13.1",
+    "css-what@>=6 <8.1.0": "8.1.0",
+    "semver@>=7 <7.8.6": "7.8.6",
+    "domutils@3": "4.1.2"
+  },
+  "trustedDependencies": [
+    "@tailwindcss/oxide",
+    "esbuild",
+    "sharp"
+  ]
 }
